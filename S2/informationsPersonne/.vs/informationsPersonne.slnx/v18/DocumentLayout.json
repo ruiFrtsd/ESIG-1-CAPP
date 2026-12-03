@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\informationsPersonne\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2000D7E1-904D-4DE2-B8C7-8F8D885FE6E1}|informationsPersonne\\informationsPersonne.vbproj|J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\informationsPersonne\\informationspersonne\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{2000D7E1-904D-4DE2-B8C7-8F8D885FE6E1}|informationsPersonne\\informationsPersonne.vbproj|j:\\[esig]\\[esig] [1]\\esig-1-capp\\s2\\informationspersonne\\informationspersonne\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{2000D7E1-904D-4DE2-B8C7-8F8D885FE6E1}|informationsPersonne\\informationsPersonne.vbproj|solutionrelative:informationspersonne\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2000D7E1-904D-4DE2-B8C7-8F8D885FE6E1}|informationsPersonne\\informationsPersonne.vbproj|j:\\[esig]\\[esig] [1]\\esig-1-capp\\s2\\informationspersonne\\informationspersonne\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "AbsoluteMoniker": "D:0:0:{2000D7E1-904D-4DE2-B8C7-8F8D885FE6E1}|informationsPersonne\\informationsPersonne.vbproj|J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\informationsPersonne\\informationspersonne\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{2000D7E1-904D-4DE2-B8C7-8F8D885FE6E1}|informationsPersonne\\informationsPersonne.vbproj|solutionrelative:informationspersonne\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     }
   ],
@@ -28,7 +28,7 @@
               "RelativeDocumentMoniker": "informationsPersonne\\mainForm.vb",
               "ToolTip": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\informationsPersonne\\informationsPersonne\\mainForm.vb",
               "RelativeToolTip": "informationsPersonne\\mainForm.vb",
-              "ViewState": "AgIAABkAAAAAAAAAAAAIwDoAAABCAAAAAAAAAA==",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwDoAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-11-19T13:07:55.708Z",
               "EditorCaption": ""
@@ -42,8 +42,7 @@
               "ToolTip": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\informationsPersonne\\informationsPersonne\\mainForm.vb [Design]",
               "RelativeToolTip": "informationsPersonne\\mainForm.vb [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-11-19T13:00:23.756Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-11-19T13:00:23.756Z"
             }
           ]
         }

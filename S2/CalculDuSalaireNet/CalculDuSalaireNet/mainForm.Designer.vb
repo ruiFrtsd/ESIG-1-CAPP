@@ -25,16 +25,16 @@ Partial Class mainForm
         Me.btnCalculer = New System.Windows.Forms.Button()
         Me.btnEffacer = New System.Windows.Forms.Button()
         Me.btnQuitter = New System.Windows.Forms.Button()
-        Me.TextBox1 = New System.Windows.Forms.TextBox()
-        Me.Label8 = New System.Windows.Forms.Label()
-        Me.Label9 = New System.Windows.Forms.Label()
-        Me.Label10 = New System.Windows.Forms.Label()
-        Me.Label11 = New System.Windows.Forms.Label()
-        Me.Label12 = New System.Windows.Forms.Label()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.Label6 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
+        Me.txtSalaireInput = New System.Windows.Forms.TextBox()
+        Me.lblSalaireNetResult = New System.Windows.Forms.Label()
+        Me.lblCNAResult = New System.Windows.Forms.Label()
+        Me.lblCotisationChomageResult = New System.Windows.Forms.Label()
+        Me.lblCaisseRetraiteResult = New System.Windows.Forms.Label()
+        Me.lblCotisationAVSResult = New System.Windows.Forms.Label()
+        Me.lblSalaireNet = New System.Windows.Forms.Label()
+        Me.lblCNA = New System.Windows.Forms.Label()
+        Me.lblCotisationChomage = New System.Windows.Forms.Label()
+        Me.lblCaisseRetraite = New System.Windows.Forms.Label()
         Me.lblCotisationAVS = New System.Windows.Forms.Label()
         Me.lblEntrezSalaire = New System.Windows.Forms.Label()
         Me.lblTitre = New System.Windows.Forms.Label()
@@ -67,100 +67,110 @@ Partial Class mainForm
         Me.btnQuitter.Text = "Quitter"
         Me.btnQuitter.UseVisualStyleBackColor = True
         '
-        'TextBox1
+        'txtSalaireInput
         '
-        Me.TextBox1.Location = New System.Drawing.Point(358, 105)
-        Me.TextBox1.Name = "TextBox1"
-        Me.TextBox1.Size = New System.Drawing.Size(100, 20)
-        Me.TextBox1.TabIndex = 28
+        Me.txtSalaireInput.Location = New System.Drawing.Point(358, 105)
+        Me.txtSalaireInput.Name = "txtSalaireInput"
+        Me.txtSalaireInput.Size = New System.Drawing.Size(100, 20)
+        Me.txtSalaireInput.TabIndex = 28
         '
-        'Label8
+        'lblSalaireNetResult
         '
-        Me.Label8.AutoSize = True
-        Me.Label8.Location = New System.Drawing.Point(355, 384)
-        Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(39, 13)
-        Me.Label8.TabIndex = 27
-        Me.Label8.Text = "Label8"
+        Me.lblSalaireNetResult.AutoSize = True
+        Me.lblSalaireNetResult.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblSalaireNetResult.Location = New System.Drawing.Point(355, 384)
+        Me.lblSalaireNetResult.Name = "lblSalaireNetResult"
+        Me.lblSalaireNetResult.Size = New System.Drawing.Size(170, 17)
+        Me.lblSalaireNetResult.TabIndex = 27
+        Me.lblSalaireNetResult.Text = "YouShouldNotSeeThis"
         '
-        'Label9
+        'lblCNAResult
         '
-        Me.Label9.AutoSize = True
-        Me.Label9.Location = New System.Drawing.Point(355, 308)
-        Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(39, 13)
-        Me.Label9.TabIndex = 26
-        Me.Label9.Text = "Label9"
+        Me.lblCNAResult.AutoSize = True
+        Me.lblCNAResult.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblCNAResult.Location = New System.Drawing.Point(355, 308)
+        Me.lblCNAResult.Name = "lblCNAResult"
+        Me.lblCNAResult.Size = New System.Drawing.Size(151, 17)
+        Me.lblCNAResult.TabIndex = 26
+        Me.lblCNAResult.Text = "YouShouldNotSeeThis"
         '
-        'Label10
+        'lblCotisationChomageResult
         '
-        Me.Label10.AutoSize = True
-        Me.Label10.Location = New System.Drawing.Point(355, 249)
-        Me.Label10.Name = "Label10"
-        Me.Label10.Size = New System.Drawing.Size(45, 13)
-        Me.Label10.TabIndex = 25
-        Me.Label10.Text = "Label10"
+        Me.lblCotisationChomageResult.AutoSize = True
+        Me.lblCotisationChomageResult.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblCotisationChomageResult.Location = New System.Drawing.Point(355, 274)
+        Me.lblCotisationChomageResult.Name = "lblCotisationChomageResult"
+        Me.lblCotisationChomageResult.Size = New System.Drawing.Size(151, 17)
+        Me.lblCotisationChomageResult.TabIndex = 25
+        Me.lblCotisationChomageResult.Text = "YouShouldNotSeeThis"
         '
-        'Label11
+        'lblCaisseRetraiteResult
         '
-        Me.Label11.AutoSize = True
-        Me.Label11.Location = New System.Drawing.Point(355, 222)
-        Me.Label11.Name = "Label11"
-        Me.Label11.Size = New System.Drawing.Size(45, 13)
-        Me.Label11.TabIndex = 24
-        Me.Label11.Text = "Label11"
+        Me.lblCaisseRetraiteResult.AutoSize = True
+        Me.lblCaisseRetraiteResult.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblCaisseRetraiteResult.Location = New System.Drawing.Point(355, 236)
+        Me.lblCaisseRetraiteResult.Name = "lblCaisseRetraiteResult"
+        Me.lblCaisseRetraiteResult.Size = New System.Drawing.Size(151, 17)
+        Me.lblCaisseRetraiteResult.TabIndex = 24
+        Me.lblCaisseRetraiteResult.Text = "YouShouldNotSeeThis"
         '
-        'Label12
+        'lblCotisationAVSResult
         '
-        Me.Label12.AutoSize = True
-        Me.Label12.Location = New System.Drawing.Point(355, 193)
-        Me.Label12.Name = "Label12"
-        Me.Label12.Size = New System.Drawing.Size(45, 13)
-        Me.Label12.TabIndex = 23
-        Me.Label12.Text = "Label12"
+        Me.lblCotisationAVSResult.AutoSize = True
+        Me.lblCotisationAVSResult.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblCotisationAVSResult.Location = New System.Drawing.Point(355, 193)
+        Me.lblCotisationAVSResult.Name = "lblCotisationAVSResult"
+        Me.lblCotisationAVSResult.Size = New System.Drawing.Size(151, 17)
+        Me.lblCotisationAVSResult.TabIndex = 23
+        Me.lblCotisationAVSResult.Text = "YouShouldNotSeeThis"
         '
-        'Label7
+        'lblSalaireNet
         '
-        Me.Label7.AutoSize = True
-        Me.Label7.Location = New System.Drawing.Point(25, 383)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(39, 13)
-        Me.Label7.TabIndex = 22
-        Me.Label7.Text = "Label7"
+        Me.lblSalaireNet.AutoSize = True
+        Me.lblSalaireNet.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblSalaireNet.Location = New System.Drawing.Point(25, 383)
+        Me.lblSalaireNet.Name = "lblSalaireNet"
+        Me.lblSalaireNet.Size = New System.Drawing.Size(104, 17)
+        Me.lblSalaireNet.TabIndex = 22
+        Me.lblSalaireNet.Text = "Salaire Net : "
         '
-        'Label6
+        'lblCNA
         '
-        Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(25, 307)
-        Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(39, 13)
-        Me.Label6.TabIndex = 21
-        Me.Label6.Text = "Label6"
+        Me.lblCNA.AutoSize = True
+        Me.lblCNA.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblCNA.Location = New System.Drawing.Point(25, 307)
+        Me.lblCNA.Name = "lblCNA"
+        Me.lblCNA.Size = New System.Drawing.Size(177, 17)
+        Me.lblCNA.TabIndex = 21
+        Me.lblCNA.Text = "CNA (0.4% du salaire brut)"
         '
-        'Label5
+        'lblCotisationChomage
         '
-        Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(25, 248)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(39, 13)
-        Me.Label5.TabIndex = 20
-        Me.Label5.Text = "Label5"
+        Me.lblCotisationChomage.AutoSize = True
+        Me.lblCotisationChomage.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblCotisationChomage.Location = New System.Drawing.Point(25, 273)
+        Me.lblCotisationChomage.Name = "lblCotisationChomage"
+        Me.lblCotisationChomage.Size = New System.Drawing.Size(273, 17)
+        Me.lblCotisationChomage.TabIndex = 20
+        Me.lblCotisationChomage.Text = "Cotisation chomage (1.1% du salaire brut)"
         '
-        'Label4
+        'lblCaisseRetraite
         '
-        Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(25, 221)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(39, 13)
-        Me.Label4.TabIndex = 19
-        Me.Label4.Text = "Label4"
+        Me.lblCaisseRetraite.AutoSize = True
+        Me.lblCaisseRetraite.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.lblCaisseRetraite.Location = New System.Drawing.Point(25, 235)
+        Me.lblCaisseRetraite.Name = "lblCaisseRetraite"
+        Me.lblCaisseRetraite.Size = New System.Drawing.Size(255, 17)
+        Me.lblCaisseRetraite.TabIndex = 19
+        Me.lblCaisseRetraite.Text = "Caisse de retaite (6.5% du salaire brut)"
         '
         'lblCotisationAVS
         '
         Me.lblCotisationAVS.AutoSize = True
+        Me.lblCotisationAVS.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblCotisationAVS.Location = New System.Drawing.Point(25, 192)
         Me.lblCotisationAVS.Name = "lblCotisationAVS"
-        Me.lblCotisationAVS.Size = New System.Drawing.Size(187, 13)
+        Me.lblCotisationAVS.Size = New System.Drawing.Size(254, 17)
         Me.lblCotisationAVS.TabIndex = 18
         Me.lblCotisationAVS.Text = "Cotisation AVS (5.3% du salaire brut) : "
         '
@@ -192,21 +202,22 @@ Partial Class mainForm
         Me.Controls.Add(Me.btnCalculer)
         Me.Controls.Add(Me.btnEffacer)
         Me.Controls.Add(Me.btnQuitter)
-        Me.Controls.Add(Me.TextBox1)
-        Me.Controls.Add(Me.Label8)
-        Me.Controls.Add(Me.Label9)
-        Me.Controls.Add(Me.Label10)
-        Me.Controls.Add(Me.Label11)
-        Me.Controls.Add(Me.Label12)
-        Me.Controls.Add(Me.Label7)
-        Me.Controls.Add(Me.Label6)
-        Me.Controls.Add(Me.Label5)
-        Me.Controls.Add(Me.Label4)
+        Me.Controls.Add(Me.txtSalaireInput)
+        Me.Controls.Add(Me.lblSalaireNetResult)
+        Me.Controls.Add(Me.lblCNAResult)
+        Me.Controls.Add(Me.lblCotisationChomageResult)
+        Me.Controls.Add(Me.lblCaisseRetraiteResult)
+        Me.Controls.Add(Me.lblCotisationAVSResult)
+        Me.Controls.Add(Me.lblSalaireNet)
+        Me.Controls.Add(Me.lblCNA)
+        Me.Controls.Add(Me.lblCotisationChomage)
+        Me.Controls.Add(Me.lblCaisseRetraite)
         Me.Controls.Add(Me.lblCotisationAVS)
         Me.Controls.Add(Me.lblEntrezSalaire)
         Me.Controls.Add(Me.lblTitre)
         Me.Name = "mainForm"
-        Me.Text = "Form1"
+        Me.RightToLeft = System.Windows.Forms.RightToLeft.No
+        Me.Text = "Calcul du salaire net"
         Me.ResumeLayout(False)
         Me.PerformLayout()
 
@@ -215,16 +226,16 @@ Partial Class mainForm
     Friend WithEvents btnCalculer As Button
     Friend WithEvents btnEffacer As Button
     Friend WithEvents btnQuitter As Button
-    Friend WithEvents TextBox1 As TextBox
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label9 As Label
-    Friend WithEvents Label10 As Label
-    Friend WithEvents Label11 As Label
-    Friend WithEvents Label12 As Label
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label6 As Label
-    Friend WithEvents Label5 As Label
-    Friend WithEvents Label4 As Label
+    Friend WithEvents txtSalaireInput As TextBox
+    Friend WithEvents lblSalaireNetResult As Label
+    Friend WithEvents lblCNAResult As Label
+    Friend WithEvents lblCotisationChomageResult As Label
+    Friend WithEvents lblCaisseRetraiteResult As Label
+    Friend WithEvents lblCotisationAVSResult As Label
+    Friend WithEvents lblSalaireNet As Label
+    Friend WithEvents lblCNA As Label
+    Friend WithEvents lblCotisationChomage As Label
+    Friend WithEvents lblCaisseRetraite As Label
     Friend WithEvents lblCotisationAVS As Label
     Friend WithEvents lblEntrezSalaire As Label
     Friend WithEvents lblTitre As Label

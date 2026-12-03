@@ -1,0 +1,13 @@
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\bin\Debug\jeuxVideo.exe.config
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\bin\Debug\jeuxVideo.exe
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\bin\Debug\jeuxVideo.pdb
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\bin\Debug\jeuxVideo.xml
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.vbproj.AssemblyReference.cache
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.Resources.resources
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.vbproj.GenerateResource.cache
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.vbproj.CoreCompileInputs.cache
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.exe
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.xml
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.pdb
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.aboutForm.resources
+J:\[ESIG]\[ESIG] [1]\ESIG-1-CAPP\S2\jeuxVideo\jeuxVideo\obj\Debug\jeuxVideo.mainForm.resources
