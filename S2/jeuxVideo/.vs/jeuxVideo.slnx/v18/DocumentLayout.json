@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|j:\\[esig]\\[esig] [1]\\esig-1-capp\\s2\\jeuxvideo\\jeuxvideo\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|solutionrelative:jeuxvideo\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxvideo\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|solutionrelative:jeuxvideo\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxvideo\\aboutform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|solutionrelative:jeuxvideo\\aboutform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+      "AbsoluteMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|j:\\[esig]\\[esig] [1]\\esig-1-capp\\s2\\jeuxvideo\\jeuxvideo\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|solutionrelative:jeuxvideo\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|j:\\[esig]\\[esig] [1]\\esig-1-capp\\s2\\jeuxvideo\\jeuxvideo\\dataaccess.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{BB762E1D-3990-49CE-B3E1-15E5C95B1A21}|jeuxVideo\\jeuxVideo.vbproj|solutionrelative:jeuxvideo\\dataaccess.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,35 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "mainForm.vb",
               "DocumentMoniker": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxVideo\\mainForm.vb",
               "RelativeDocumentMoniker": "jeuxVideo\\mainForm.vb",
               "ToolTip": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxVideo\\mainForm.vb",
               "RelativeToolTip": "jeuxVideo\\mainForm.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-12-03T13:50:48.251Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "aboutForm.vb [Design]",
-              "DocumentMoniker": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxVideo\\aboutForm.vb",
-              "RelativeDocumentMoniker": "jeuxVideo\\aboutForm.vb",
-              "ToolTip": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxVideo\\aboutForm.vb [Design]",
-              "RelativeToolTip": "jeuxVideo\\aboutForm.vb [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-12-03T13:28:03.117Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "mainForm.vb [Design]",
               "DocumentMoniker": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxVideo\\mainForm.vb",
               "RelativeDocumentMoniker": "jeuxVideo\\mainForm.vb",
@@ -59,6 +48,19 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-12-03T13:17:43.701Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataAccess.vb",
+              "DocumentMoniker": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxVideo\\DataAccess.vb",
+              "RelativeDocumentMoniker": "jeuxVideo\\DataAccess.vb",
+              "ToolTip": "J:\\[ESIG]\\[ESIG] [1]\\ESIG-1-CAPP\\S2\\jeuxVideo\\jeuxVideo\\DataAccess.vb",
+              "RelativeToolTip": "jeuxVideo\\DataAccess.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAC/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-12-10T13:48:17.718Z",
+              "EditorCaption": ""
             }
           ]
         }
